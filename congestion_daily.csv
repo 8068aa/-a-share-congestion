@@ -3704,3 +3704,4 @@
 {"date": "2026-12-18", "congestionPercent": 43.45, "close": 3619.74, "n": 5582, "k": 280, "totalAmountYi": 13560, "top5AmountYi": 5892}
 {"date": "2026-12-21", "congestionPercent": 41.17, "close": null, "n": 5582, "k": 280, "totalAmountYi": 13681, "top5AmountYi": 5632}
 {"date": "2026-12-22", "congestionPercent": 44.55, "close": 3603.06, "n": 5582, "k": 280, "totalAmountYi": 14428, "top5AmountYi": 6428}
+{"date": "2026-12-23", "congestionPercent": 43.71, "close": 3578.63, "n": 5583, "k": 280, "totalAmountYi": 13186, "top5AmountYi": 5764}
